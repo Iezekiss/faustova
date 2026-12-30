@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Помощник врача · Faustova",
+  "short_name": "Помощник врача",
+  "description": "Прайс, расчёт стоимости и карты пациентов на вашем устройстве",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f0e7",
+  "theme_color": "#6c5136",
+  "lang": "ru",
+  "icons": [
+    {"src":"./icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"./icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+    {"src":"./icons/icon-maskable.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}
